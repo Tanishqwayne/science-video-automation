@@ -1,0 +1,21 @@
+title: "What If Earth Lost Its Atmosphere?"
+narration: "assets/narration.mp3"
+# Optional background music:
+# music: "assets/music.mp3"
+music_volume: 0.10
+output_dir: "outputs"
+formats: [youtube, shorts]
+fps: 30
+scenes:
+  - title: "Opening question"
+    visual: "assets/visuals/01-opening.jpg"
+    narration_start: 0
+    narration_end: 18
+  - title: "The atmosphere disappears"
+    visual: "assets/visuals/02-atmosphere.jpg"
+    narration_start: 18
+    narration_end: 42
+  - title: "The consequences"
+    visual: "assets/visuals/03-consequences.jpg"
+    narration_start: 42
+    narration_end: 75
